@@ -1,0 +1,4 @@
+instance,title,language,representation,pattern_case,faster,slower,fast_ms,slow_ms,observed_speedup,code_points,matches
+ar_article_0184,2004,ar,utf8_bytes,absent_8,BMH,KMP,0.0061,0.0264,4.327868852459016,6024,0
+en_article_0158,Atom,en,utf8_bytes,present_8,std_find,BMH,0.0016,0.0852,53.24999999999999,51257,1
+ar_article_0201,سلالة العلويين الفيلاليين الحاكمة,ar,code_points,absent_8,std_find,Aho-Corasick,0.0032,0.0441,13.78125,9667,0

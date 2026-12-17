@@ -1,0 +1,29 @@
+# Generated and machine-local files
+build/
+runs/
+reproduced/
+reproduced*/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.exe
+*.o
+*.obj
+*.a
+*.dll
+*.so
+*.tmp
+*.partial.csv
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+# Text datasets and downloads are not published; provenance is in evidence archive.
+datasets/
+*.bz2
+*.xml
+*.jsonl.gz
+*.bak

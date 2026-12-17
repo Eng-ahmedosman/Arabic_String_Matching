@@ -1,0 +1,17 @@
+language,representation,algorithm,median_peak_working_set_bytes,median_peak_private_commit_bytes,median_before_working_set_bytes
+ar,code_points,Aho-Corasick,6230016.0,1269760.0,6160384.0
+ar,code_points,BMH,6223872.0,1265664.0,6150144.0
+ar,code_points,KMP,6221824.0,1269760.0,6168576.0
+ar,code_points,std_find,6223872.0,1275904.0,6162432.0
+ar,utf8_bytes,Aho-Corasick,6170624.0,1165312.0,6146048.0
+ar,utf8_bytes,BMH,6162432.0,1167360.0,6144000.0
+ar,utf8_bytes,KMP,6162432.0,1163264.0,6144000.0
+ar,utf8_bytes,std_find,6154240.0,1161216.0,6148096.0
+en,code_points,Aho-Corasick,6303744.0,1404928.0,6227968.0
+en,code_points,BMH,6326272.0,1400832.0,6242304.0
+en,code_points,KMP,6313984.0,1402880.0,6236160.0
+en,code_points,std_find,6309888.0,1402880.0,6234112.0
+en,utf8_bytes,Aho-Corasick,6168576.0,1163264.0,6152192.0
+en,utf8_bytes,BMH,6164480.0,1163264.0,6148096.0
+en,utf8_bytes,KMP,6162432.0,1163264.0,6148096.0
+en,utf8_bytes,std_find,6156288.0,1163264.0,6148096.0
